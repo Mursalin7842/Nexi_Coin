@@ -35,7 +35,7 @@ An AI-powered cryptocurrency risk assessment tool that uses machine learning to 
 
 1. **Clone the repository**
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/Mursalin7842/Nexi_Coin.git
    cd Nexi_Coin
    ```
 
