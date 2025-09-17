@@ -4,12 +4,12 @@ An AI-powered cryptocurrency risk assessment tool that uses machine learning to 
 
 ## 🌟 Features
 
-- **Machine Learning Prediction**: XGBoost model trained on historical cryptocurrency data
-- **Real-time Data**: Fetches live market data from Binance API
-- **Technical Analysis**: 25+ technical indicators including RSI, MACD, Bollinger Bands, ADX
-- **Risk Classification**: Provides HIGH/MEDIUM/LOW risk levels with probability scores
-- **Web Interface**: Beautiful, responsive HTML interface for easy interaction
-- **REST API**: Complete Flask API for integration with other applications
+- **Machine Learning Prediction**: XGBoost model trained on historical cryptocurrency data.
+- **Real-time Data**: Fetches live market data from Binance API.
+- **Technical Analysis**: 25+ technical indicators including RSI, MACD, Bollinger Bands, ADX.
+- **Risk Classification**: Provides HIGH/MEDIUM/LOW risk levels with probability scores.
+- **Web Interface**: Beautiful, responsive HTML interface for easy interaction.
+- **REST API**: Complete Flask API for integration with other applications.
 
 ## 📊 Model Details
 
